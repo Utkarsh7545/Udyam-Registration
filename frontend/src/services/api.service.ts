@@ -1,7 +1,7 @@
 import axios from "axios";
 import { type ApiResponse, type FormSubmissionData } from "../types/form.types";
 
-const API_BASE_URL = "http://localhost:3001/api";
+const API_BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:3001/api";
 
 // Helper function to check if error is an axios error
 function isAxiosError(error: unknown): error is {
